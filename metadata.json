@@ -1,0 +1,6 @@
+{
+  "name": "Répartia — Constitution de classes",
+  "description": "Application de constitution intelligente de classes à partir de fichiers Excel/CSV avec gestion des contraintes (LV2, CHAM, comportement, options, séparations, affinités), propositions IA et échanges interactifs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

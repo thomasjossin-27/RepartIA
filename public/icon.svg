@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338CA" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <!-- 4 balanced class cards emblem -->
+  <g transform="translate(96, 96)">
+    <rect x="0" y="0" width="144" height="144" rx="28" fill="#FFFFFF" />
+    <rect x="24" y="34" width="64" height="16" rx="8" fill="#4338CA" />
+    <rect x="24" y="68" width="96" height="12" rx="6" fill="#CBD5E1" />
+    <rect x="24" y="94" width="76" height="12" rx="6" fill="#CBD5E1" />
+
+    <rect x="176" y="0" width="144" height="144" rx="28" fill="#FFFFFF" fill-opacity="0.94" />
+    <rect x="200" y="34" width="64" height="16" rx="8" fill="#059669" />
+    <rect x="200" y="68" width="96" height="12" rx="6" fill="#CBD5E1" />
+    <rect x="200" y="94" width="84" height="12" rx="6" fill="#CBD5E1" />
+
+    <rect x="0" y="176" width="144" height="144" rx="28" fill="#FFFFFF" fill-opacity="0.94" />
+    <rect x="24" y="210" width="64" height="16" rx="8" fill="#059669" />
+    <rect x="24" y="244" width="96" height="12" rx="6" fill="#CBD5E1" />
+    <rect x="24" y="270" width="84" height="12" rx="6" fill="#CBD5E1" />
+
+    <rect x="176" y="176" width="144" height="144" rx="28" fill="#FFFFFF" />
+    <rect x="200" y="210" width="64" height="16" rx="8" fill="#4338CA" />
+    <rect x="200" y="244" width="96" height="12" rx="6" fill="#CBD5E1" />
+    <rect x="200" y="270" width="76" height="12" rx="6" fill="#CBD5E1" />
+  </g>
+</svg>
